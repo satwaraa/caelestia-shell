@@ -55,6 +55,11 @@ Variants {
                 screen: win.modelData
                 wallpaper: wallpaper
             }
+
+            BackgroundLyrics {
+                anchors.fill: parent
+                screen: win.modelData
+            }
         }
 
         Loader {
